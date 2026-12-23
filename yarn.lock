@@ -1375,6 +1375,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/runtime@npm:^7.15.0":
+  version: 7.29.20
+  resolution: "@babel/runtime@npm:7.29.20"
+  checksum: 10c0/33ee4d1d255812ee17f6d8db14a0bcef7a123bb6b28efb239f01b39f6bc2ec5bfc92050b5763e22ab7b46a4a5e4d7143b472f8008c5d558816c268b9ae770cc7
+  languageName: node
+  linkType: hard
+
 "@babel/template@npm:7.8.6":
   version: 7.8.6
   resolution: "@babel/template@npm:7.8.6"
@@ -1499,6 +1506,7 @@ __metadata:
     "@babel/plugin-syntax-dynamic-import": "npm:^7.8.3"
     "@babel/plugin-transform-runtime": "npm:^7.15.0"
     "@babel/preset-env": "npm:^7.15.0"
+    "@babel/runtime": "npm:^7.15.0"
     "@casl/ability": "npm:^2.5.1"
     "@types/jest": "npm:^23.3.13"
     "@types/mocha": "npm:^5.2.5"

@@ -20,3 +20,20 @@ registerWidget({
   description: "Shows one number, formatted with a numeric pattern, followed by its unit (e.g. 21.5 °C). Connect Value to a numeric tag; with a writable tag the user can click the number to type a new value, limited by Min and Max",
   help: widgetHelp( require.context( "./widgets/NumericLabel/docs", true, /\.md$/ ) )
 }, manifest); 
+
+// ProgressBar: Vue 2 component (classic SDK widget) (created by corvina-sdk create widget vue)
+import ProgressBar from "./widgets/ProgressBar/ProgressBar";
+import ProgressBarVue from "./widgets/ProgressBar/ProgressBar.vue";
+import { progressBarGallery } from "./widgets/ProgressBar/ProgressBarGallery";
+import { widgetType as ProgressBarType } from "./widgets/ProgressBar/defs";
+registerWidget({
+  type: ProgressBarType,  // The value is Hiflex.ProgressBar
+  class: ProgressBar,
+  component: ProgressBarVue,
+  gfx: progressBarGallery.getDefaultConfiguration,
+  props: progressBarGallery.getPropsHandler(),
+  icon: adjustPath( require( "./resources/images/progressbar.svg" ) ),
+  category: "General",
+  displayName: "Progress Bar",
+  description: "A Progress Bar widget with option for a horizontal or vertical bar"
+}, manifest); 

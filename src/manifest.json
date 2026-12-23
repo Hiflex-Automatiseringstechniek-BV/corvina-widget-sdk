@@ -3,13 +3,16 @@
     "source": "sdk",
     "main": "lib.js",
     "widgets": [ 
-                "Hiflex.NumericLabel"],
+                "Hiflex.NumericLabel",
+                "Hiflex.ProgressBar"],
     "resources": {
         "images": [
-            "numericlabel.svg"
+            "numericlabel.svg",
+            "progressbar.svg"
         ],
         "icon": [
-            "numericlabel.svg"
+            "numericlabel.svg",
+            "progressbar.svg"
         ]
     }
 }
