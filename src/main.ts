@@ -1,26 +1,22 @@
 declare var adjustPath;
 import { registerWidget, registerPropControl } from "corvina";
 import manifest from "./manifest.json";
-
-import MyWidget from "./examples/MyWidget/MyWidget";
-import MyWidgetVue from "./examples/MyWidget/MyWidget.vue";
-import { myWidgetGallery } from "./examples/MyWidget/MyWidgetGallery";
-import { widgetType as MyWidgetType } from "./examples/MyWidget/defs";
 import { widgetHelp } from "./help";
 
-// Registering widget
-const iconMyWidget = require( "./resources/images/corvina-widget1.png" );
+// NumericLabel: Vue 2 component (classic SDK widget) (created by corvina-sdk create widget vue)
+import NumericLabel from "./widgets/NumericLabel/NumericLabel";
+import NumericLabelVue from "./widgets/NumericLabel/NumericLabel.vue";
+import { numericLabelGallery } from "./widgets/NumericLabel/NumericLabelGallery";
+import { widgetType as NumericLabelType } from "./widgets/NumericLabel/defs";
 registerWidget({
-  type: MyWidgetType,  // The value is org.MyWidget
-  class: MyWidget,
-  component: MyWidgetVue,
-  gfx: myWidgetGallery.getDefaultConfiguration,
-  props: myWidgetGallery.getPropsHandler(),
-  icon: adjustPath( iconMyWidget ),
-  category: "MyGallery",
-  // The help of the widget, from docs/<locale>/<page>.md (see src/help.ts): a guide of two pages
-  help: widgetHelp( require.context( "./examples/MyWidget/docs", true, /\.md$/ ), { home: "overview" } ),
-  displayName: "My Widget",
-  // What the widget shows and what its properties are for: the Corvina AI assistant reads it
-  description: "Example widget showing a message and a value read from a tag"
-}, manifest);
+  type: NumericLabelType,  // The value is Hiflex.NumericLabel
+  class: NumericLabel,
+  component: NumericLabelVue,
+  gfx: numericLabelGallery.getDefaultConfiguration,
+  props: numericLabelGallery.getPropsHandler(),
+  icon: adjustPath( require( "./resources/images/numericlabel.svg" ) ),
+  category: "General",
+  displayName: "Numeric Label",
+  description: "Shows one number, formatted with a numeric pattern, followed by its unit (e.g. 21.5 °C). Connect Value to a numeric tag; with a writable tag the user can click the number to type a new value, limited by Min and Max",
+  help: widgetHelp( require.context( "./widgets/NumericLabel/docs", true, /\.md$/ ) )
+}, manifest); 
