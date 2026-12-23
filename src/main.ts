@@ -38,3 +38,22 @@ registerWidget({
   description: "A Progress Bar widget with option for a horizontal or vertical bar",
   help: widgetHelp( require.context( "./widgets/ProgressBar/docs", true, /\.md$/ ) )
 }, manifest);
+
+import ImageButton from "./widgets/ImageButton/ImageButton";
+import ImageButtonVue from "./widgets/ImageButton/ImageButton.vue";
+import ImageButtonImagesPropControl from "./widgets/ImageButton/ImageButtonImagesPropControl.vue";
+import { imageButtonGallery } from "./widgets/ImageButton/ImageButtonGallery";
+import { widgetType as ImageButtonType } from "./widgets/ImageButton/defs";
+registerPropControl( ImageButtonImagesPropControl );
+registerWidget({
+  type: ImageButtonType,  // The value is Hiflex.ImageButton
+  class: ImageButton,
+  component: ImageButtonVue,
+  gfx: imageButtonGallery.getDefaultConfiguration,
+  props: imageButtonGallery.getPropsHandler(),
+  icon: adjustPath( require( "./resources/images/imagebutton.svg" ) ),
+  category: "General",
+  displayName: "Image Button",
+  description: "On/off button drawn with two images: shows the off image when Value is 0 and the on image otherwise. Connect Value to a boolean or numeric tag: with a read/write tag a click switches it between 0 and 1; with a read-only tag the button only shows the state",
+  help: widgetHelp( require.context( "./widgets/ImageButton/docs", true, /\.md$/ ) )
+}, manifest);    

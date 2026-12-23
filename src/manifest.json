@@ -4,15 +4,20 @@
     "main": "lib.js",
     "widgets": [ 
                 "Hiflex.NumericLabel",
-                "Hiflex.ProgressBar"],
+                "Hiflex.ProgressBar", 
+                "Hiflex.ImageButton"],
     "resources": {
         "images": [
             "numericlabel.svg",
-            "progressbar.svg"
+            "progressbar.svg",
+            "imagebutton.svg",
+            "toggle_off_cross.svg",
+            "toggle_on_check.svg"
         ],
         "icon": [
             "numericlabel.svg",
-            "progressbar.svg"
+            "progressbar.svg",
+            "imagebutton.svg"
         ]
     }
 }
