@@ -20,8 +20,8 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:zoom="10.178572"
-     inkscape:cx="6.5824558"
-     inkscape:cy="21.171929"
+     inkscape:cx="-1.4245613"
+     inkscape:cy="12.035087"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="1912"
@@ -37,30 +37,6 @@
       }
     </style>
   </defs>
-  <path
-     class="cls-1"
-     d="M 40.372954,42 H 1.5523131 C 0.97597279,42 0,40.240001 0,37.999999 0,35.760003 0.97597279,34 1.5523131,34 H 40.372954 C 40.949293,34 42,35.621062 42,37.861061 42,40.101062 40.949293,42 40.372954,42 Z"
-     id="path3"
-     style="fill:#b3b3b3;fill-opacity:1;stroke-width:4.05794"
-     sodipodi:nodetypes="sssssss" />
-  <path
-     class="cls-1"
-     d="M 17.9824,40 H 3.9987302 C 3.6118302,40 3,39.119999 3,38 3,36.880001 3.6118302,36 3.9987302,36 H 17.9824 C 18.3693,36 19,36.914736 19,38.034735 19,39.154734 18.3693,40 17.9824,40 Z"
-     id="path4"
-     style="fill:#ffffff;stroke-width:2.35098"
-     sodipodi:nodetypes="sssssss" />
-  <path
-     class="cls-1"
-     d="M 42,1.2396553 V 30.817286 C 42,31.256403 40.240002,32 37.999999,32 35.760003,32 34,31.256403 34,30.817286 V 1.2396553 C 34,0.80053867 35.621063,0 37.86106,0 40.101062,0 42,0.80053867 42,1.2396553 Z"
-     id="path3-4"
-     style="fill:#b3b3b3;fill-opacity:1;stroke-width:3.54205"
-     sodipodi:nodetypes="sssssss" />
-  <path
-     class="cls-1"
-     d="M 40,9.3992 V 28.626748 C 40,29.158735 39.12,30 38,30 36.880001,30 36,29.158735 36,28.626748 V 9.3992 C 36,8.867211 36.914736,8 38.034735,8 39.154734,8 40,8.867211 40,9.3992 Z"
-     id="path4-8"
-     style="fill:#ffffff;stroke-width:2.75678"
-     sodipodi:nodetypes="sssssss" />
   <text
      xml:space="preserve"
      style="font-size:5.33333px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:none;stroke-width:30.8598"
@@ -71,4 +47,26 @@
        id="tspan4"
        x="4.5684209"
        y="14.098246" /></text>
+  <path
+     id="path1"
+     style="opacity:1;fill:#b3b3b3;stroke:none;stroke-width:0;stroke-opacity:0"
+     d="M 5 32 A 5 5 0 0 0 0 37 A 5 5 0 0 0 5 42 L 37 42 A 5 5 0 0 0 37.044922 42 A 5 5 0 0 0 42.044922 37 A 5 5 0 0 0 37.044922 32 A 5 5 0 0 0 37 32 L 5 32 z " />
+  <path
+     id="path1-2"
+     style="opacity:1;fill:#ffffff;stroke:none;stroke-width:0;stroke-opacity:0"
+     d="M 5.0780718,33.5 A 3.4791839,3.4999647 0 0 0 1.6,37 3.4791839,3.4999647 0 0 0 5.0780718,40.5 H 26.512214 27.345647 27.378237 32.6 v -7 h -5.221763 -0.03259 -0.833433 z" />
+  <rect
+     style="opacity:1;fill:#b3b3b3;stroke:none;stroke-width:0;stroke-opacity:0"
+     id="rect2"
+     width="10"
+     height="31"
+     x="28"
+     y="0" />
+  <rect
+     style="fill:#ffffff;stroke:none;stroke-width:0;stroke-opacity:0"
+     id="rect2-1"
+     width="7"
+     height="19.5"
+     x="29.5"
+     y="10" />
 </svg>

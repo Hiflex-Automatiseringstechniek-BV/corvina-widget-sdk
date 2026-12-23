@@ -5,19 +5,22 @@
     "widgets": [ 
                 "Hiflex.NumericLabel",
                 "Hiflex.ProgressBar", 
-                "Hiflex.ImageButton"],
+                "Hiflex.ImageButton", 
+                "Hiflex.StateImage"],
     "resources": {
         "images": [
             "numericlabel.svg",
             "progressbar.svg",
             "imagebutton.svg",
             "toggle_off_cross.svg",
-            "toggle_on_check.svg"
+            "toggle_on_check.svg",
+            "stateimage.svg"
         ],
         "icon": [
             "numericlabel.svg",
             "progressbar.svg",
-            "imagebutton.svg"
+            "imagebutton.svg",
+            "stateimage.svg"
         ]
     }
 }

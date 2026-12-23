@@ -56,4 +56,24 @@ registerWidget({
   displayName: "Image Button",
   description: "On/off button drawn with two images: shows the off image when Value is 0 and the on image otherwise. Connect Value to a boolean or numeric tag: with a read/write tag a click switches it between 0 and 1; with a read-only tag the button only shows the state",
   help: widgetHelp( require.context( "./widgets/ImageButton/docs", true, /\.md$/ ) )
-}, manifest);    
+}, manifest);
+
+// StateImage: image gallery controlled by a value, boolean or image title
+import StateImage from "./widgets/StateImage/StateImage";
+import StateImageVue from "./widgets/StateImage/StateImage.vue";
+import StateImageImagesPropControl from "./widgets/StateImage/StateImageImagesPropControl.vue";
+import { stateImageGallery } from "./widgets/StateImage/StateImageGallery";
+import { widgetType as StateImageType } from "./widgets/StateImage/defs";
+registerPropControl( StateImageImagesPropControl );
+registerWidget({
+  type: StateImageType,
+  class: StateImage,
+  component: StateImageVue,
+  gfx: stateImageGallery.getDefaultConfiguration,
+  props: stateImageGallery.getPropsHandler(),
+  icon: adjustPath( require( "./resources/images/stateimage.svg" ) ),
+  category: "General",
+  displayName: "State Image",
+  description: "Shows an image selected by a value, boolean or image name",
+  help: widgetHelp( require.context( "./widgets/StateImage/docs", true, /\.md$/ ) )
+}, manifest);  
