@@ -35,5 +35,6 @@ registerWidget({
   icon: adjustPath( require( "./resources/images/progressbar.svg" ) ),
   category: "General",
   displayName: "Progress Bar",
-  description: "A Progress Bar widget with option for a horizontal or vertical bar"
-}, manifest); 
+  description: "A Progress Bar widget with option for a horizontal or vertical bar",
+  help: widgetHelp( require.context( "./widgets/ProgressBar/docs", true, /\.md$/ ) )
+}, manifest);
