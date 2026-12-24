@@ -1,7 +1,7 @@
 <template>
   <div class="column-headers-control">
-    <div v-if="headers.length === 0" class="empty">
-      No custom headers. Generated column labels will be used.
+    <div v-if="headers.length === 0" class="prop-control empty">
+      No custom headers.<br>Generated column labels will be used.
     </div>
     <div v-for="(header, index) in headers" :key="index" class="prop-control header-row">
       <div style="display: flex; width: 100%; align-content: stretch;">
@@ -20,9 +20,12 @@
         </div>
       </div>
     </div>
-    <button type="button" class="add" :disabled="headers.length >= columnCount" @click="add">
-      Add Header
-    </button>
+    <!-- prop-control: the indent of the properties panel, like the header fields above -->
+    <div class="prop-control">
+      <button type="button" class="add" :disabled="headers.length >= columnCount" @click="add">
+        Add Header
+      </button>
+    </div>
   </div>
 </template>
 
@@ -72,7 +75,7 @@ export default {
 
 <style scoped>
 .column-headers-control { display: flex; flex-direction: column; padding-bottom: 8px; }
-.empty { padding: 4px 8px; color: rgba(0, 0, 0, .6); font-size: 12px; }
+.empty { padding-top: 4px; padding-bottom: 4px; color: rgba(0, 0, 0, .6); font-size: 12px; }
 .header-row { width: 100%; margin-top: 6px; }
 .header-actions { display: flex; align-items: center; margin-top: 0; align-self: center; }
 .header-clear { width: 22px; height: 22px; padding: 0; border: none; background: transparent; color: inherit; opacity: .6; cursor: pointer; font: inherit; }
