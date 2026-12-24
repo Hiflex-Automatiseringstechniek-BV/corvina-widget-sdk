@@ -95,3 +95,23 @@ registerWidget({
   description: "Card with a round gauge: an arc that fills between Min and Max, with the value and a label (e.g. the unit) in the middle and an optional icon above. Connect Value to a numeric tag, e.g. a power, speed or temperature",
   help: widgetHelp( require.context( "./widgets/GaugeCard/docs", true, /\.md$/ ) )
 }, manifest);
+
+// DelimiterDataTable: Vue 2 component for displaying delimited historical data in columns
+import DelimiterDataTable from "./widgets/DelimiterDataTable/DelimiterDataTable";
+import DelimiterDataTableVue from "./widgets/DelimiterDataTable/DelimiterDataTable.vue";
+import { delimiterDataTableGallery } from "./widgets/DelimiterDataTable/DelimiterDataTableGallery";
+import { widgetType as DelimiterDataTableType } from "./widgets/DelimiterDataTable/defs";
+import DelimiterDataTableColumnHeadersPropControl from "./widgets/DelimiterDataTable/DelimiterDataTableColumnHeadersPropControl.vue";
+registerPropControl( DelimiterDataTableColumnHeadersPropControl );
+registerWidget({
+  type: DelimiterDataTableType,
+  class: DelimiterDataTable,
+  component: DelimiterDataTableVue,
+  gfx: delimiterDataTableGallery.getDefaultConfiguration,
+  props: delimiterDataTableGallery.getPropsHandler(),
+  icon: adjustPath( require( "./resources/images/delimiterdatatable.svg" ) ),
+  category: "Tables",
+  displayName: "Delimiter Data Table",
+  description: "Shows historical string samples with timestamp and configurable delimiter-separated columns",
+  help: widgetHelp( require.context( "./widgets/DelimiterDataTable/docs", true, /\.md$/ ) )
+}, manifest); 

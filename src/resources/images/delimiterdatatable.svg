@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Livello_2"
+   data-name="Livello 2"
+   viewBox="0 0 42 42"
+   width="42"
+   height="42"
+   version="1.1"
+   sodipodi:docname="delimiterdatatable.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="9.6071429"
+     inkscape:cx="10.513011"
+     inkscape:cy="24.304833"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="Livello_2" />
+  <defs
+     id="defs1">
+    <style
+       id="style1">.cls-1{fill:#c8c8c8;}</style>
+  </defs>
+  <path
+     class="cls-1"
+     d="M 39,0 H 3 C 1.3431458,0 0,1.3431458 0,3 v 36 c 0,1.656854 1.3431458,3 3,3 h 36 c 1.656854,0 3,-1.343146 3,-3 V 3 C 42,1.3431458 40.656854,0 39,0 Z M 3,2 h 36 c 0.552285,0 1,0.4477153 1,1 v 7.67 H 2 V 3 C 2,2.4477153 2.4477153,2 3,2 Z m 27,10.67 v 7 h -8 v -7 z m -10,7 h -8 v -7 h 8 z m -10,0 H 2 v -7 h 8 z m 0,2 v 8 H 2 v -8 z m 2,0 h 8 v 8 h -8 z m 8,10 V 40 h -8 v -8.32 z m 12,-12 v -7 h 8 v 7 z M 2,39 v -7.32 h 8 V 40 H 3 C 2.4477153,40 2,39.552285 2,39 Z"
+     id="path1"
+     sodipodi:nodetypes="ssssssssssssccsscccccccccccccccccccccccccccccccccccscccss" />
+  <path
+     style="font-weight:bold;font-size:34.7695px;line-height:0.1;font-family:Amble;-inkscape-font-specification:'Amble Bold';opacity:0.846656;fill:#ffffff;stroke:#ffffff;stroke-width:0"
+     d="m 25.228671,37.108177 h 4.787598 l -2.852186,8.760284 -3.293595,-0.543274 z M 24.906103,25.139183 h 4.821552 v 4.14246 h -4.821552 z"
+     id="text1"
+     inkscape:transform-center-x="1.0408922"
+     inkscape:transform-center-y="0.20817844"
+     transform="scale(1.1504337,0.86923739)"
+     aria-label=";" />
+</svg>
