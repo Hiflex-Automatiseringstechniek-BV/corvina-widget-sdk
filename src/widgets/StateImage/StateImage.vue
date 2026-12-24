@@ -9,7 +9,8 @@
 
 <script>
 import { useCorvinaI18n } from "corvina";
-import { applySvgFillColor, isSvgImage, resolveImageIndex, toBoolean } from "./defs";
+import { applySvgFillColor, isSvgImage, resolveImageIndex } from "./defs";
+import { toBoolean } from "../../utils/toBoolean";
 
 const i18n = useCorvinaI18n({
   "en-US": { "noImages": "No images: add them in the properties panel", "notFound": "No image for \"{value}\"", "loading": "Loading..." },

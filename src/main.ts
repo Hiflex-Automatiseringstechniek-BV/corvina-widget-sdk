@@ -77,3 +77,21 @@ registerWidget({
   description: "Shows an image selected by a value, boolean or image name",
   help: widgetHelp( require.context( "./widgets/StateImage/docs", true, /\.md$/ ) )
 }, manifest);  
+
+// Gauge: Vue 2 component (classic SDK widget) (created by corvina-sdk create widget vue)
+import GaugeCard from "./widgets/GaugeCard/GaugeCard";
+import GaugeCardVue from "./widgets/GaugeCard/GaugeCard.vue";
+import { gaugeCardGallery } from "./widgets/GaugeCard/GaugeCardGallery";
+import { widgetType as GaugeCardType } from "./widgets/GaugeCard/defs";
+registerWidget({
+  type: GaugeCardType,  // The value is Hiflex.Gauge
+  class: GaugeCard,
+  component: GaugeCardVue,
+  gfx: gaugeCardGallery.getDefaultConfiguration,
+  props: gaugeCardGallery.getPropsHandler(),
+  icon: adjustPath( require( "./resources/images/gaugecard.svg" ) ),
+  category: "Cards",
+  displayName: "Gauge Card",
+  description: "Card with a round gauge: an arc that fills between Min and Max, with the value and a label (e.g. the unit) in the middle and an optional icon above. Connect Value to a numeric tag, e.g. a power, speed or temperature",
+  help: widgetHelp( require.context( "./widgets/GaugeCard/docs", true, /\.md$/ ) )
+}, manifest);

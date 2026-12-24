@@ -11,7 +11,7 @@
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
+   xmlns:svg="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
   <sodipodi:namedview
      id="namedview1"
      pagecolor="#ffffff"
@@ -39,22 +39,24 @@
      class="cls-1"
      d="M 10.380001,12 H 9.3 L 8.4533316,16.011102 H 5.0799994 L 5.9266647,12 H 4.8533324 L 4.0066655,16.011102 H 0.8133332 v 0.92058 H 3.8133326 L 2.9199994,21.181896 H 0 v 0.896669 H 2.7133332 L 1.9133331,26 H 2.9866652 L 3.8133326,22.054654 H 7.146665 L 6.3466648,26 H 7.4199986 L 8.2466631,22.054654 H 11.179997 V 21.157985 H 8.4399971 L 9.333333,16.907771 H 12 V 16.011102 H 9.526668 Z m -3.0000034,9.181896 h -3.386665 l 0.8933328,-4.250214 h 3.3733322 z"
      id="path1"
-     style="stroke-width:0.631284;fill:#b3b3b3" />
+     transform="translate(0.1)"
+     style="fill:#b3b3b3;stroke:#b3b3b3;stroke-linejoin:miter;stroke-width:0.2" />
   <path
      class="cls-1"
      d="m 26.08,12 h -1.079999 l -0.846667,4.011102 H 20.78 L 21.626666,12 h -1.073333 l -0.846667,4.011102 h -3.193333 v 0.92058 h 3 L 18.62,21.181897 H 15.7 v 0.896668 h 2.713334 L 17.613333,26 h 1.073333 l 0.826667,-3.945346 h 3.333334 L 22.046666,26 H 23.12 l 0.826667,-3.945346 H 26.88 v -0.89667 h -2.74 l 0.893333,-4.250213 H 27.7 v -0.896669 h -2.473334 z m -3,9.181897 h -3.386667 l 0.893334,-4.250215 h 3.373334 z"
      id="path1-5"
-     style="fill:#b3b3b3;stroke-width:0.631284" />
+     style="fill:#b3b3b3;stroke:#b3b3b3;stroke-linejoin:miter;stroke-width:0.2" />
   <path
      class="cls-1"
      d="M 41.38713,12 H 30.61287 A 0.61287027,0.59574468 0 0 0 30,12.595745 v 2.317447 h 1.225741 V 13.191489 H 35.38713 V 24.808511 H 33.003064 V 26 h 5.993872 V 24.808511 H 36.61287 V 13.191489 h 4.161389 v 1.721703 H 42 V 12.595745 A 0.61287027,0.59574468 0 0 0 41.38713,12 Z"
      id="path1-8"
-     style="fill:#b3b3b3;stroke-width:0.604247" />
+     transform="translate(-0.125)"
+     style="fill:#b3b3b3;stroke:#b3b3b3;stroke-linejoin:miter;stroke-width:0.25" />
   <rect
      style="opacity:0.846656;fill:#b3b3b3;fill-opacity:1;stroke:#808184;stroke-width:0;stroke-opacity:0"
      id="rect1"
-     width="2"
-     height="2"
-     x="12.5"
-     y="24" />
+     width="2.42"
+     height="2.42"
+     x="12.29"
+     y="23.68" />
 </svg>

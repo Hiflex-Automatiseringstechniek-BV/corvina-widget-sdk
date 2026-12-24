@@ -6,7 +6,8 @@
                 "Hiflex.NumericLabel",
                 "Hiflex.ProgressBar", 
                 "Hiflex.ImageButton", 
-                "Hiflex.StateImage"],
+                "Hiflex.StateImage",
+                "Hiflex.GaugeCard"],
     "resources": {
         "images": [
             "numericlabel.svg",
@@ -14,13 +15,15 @@
             "imagebutton.svg",
             "toggle_off_cross.svg",
             "toggle_on_check.svg",
-            "stateimage.svg"
+            "stateimage.svg",
+            "gaugecard.svg"
         ],
         "icon": [
             "numericlabel.svg",
             "progressbar.svg",
             "imagebutton.svg",
-            "stateimage.svg"
+            "stateimage.svg",
+            "gaugecard.svg"
         ]
     }
 }
