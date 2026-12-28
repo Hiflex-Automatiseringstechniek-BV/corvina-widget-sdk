@@ -8,7 +8,8 @@
                 "Hiflex.ImageButton", 
                 "Hiflex.StateImage",
                 "Hiflex.GaugeCard",
-                "Hiflex.DelimiterDataTable"],
+                "Hiflex.DelimiterDataTable",
+                "Hiflex.BarCard"],
     "resources": {
         "images": [
             "numericlabel.svg",
@@ -18,7 +19,8 @@
             "toggle_on_check.svg",
             "stateimage.svg",
             "gaugecard.svg",
-            "delimiterdatatable.svg"
+            "delimiterdatatable.svg",
+            "barcard.svg"
         ],
         "icon": [
             "numericlabel.svg",
@@ -26,7 +28,8 @@
             "imagebutton.svg",
             "stateimage.svg",
             "gaugecard.svg",
-            "delimiterdatatable.svg"
+            "delimiterdatatable.svg",
+            "barcard.svg"
         ]
     }
 }

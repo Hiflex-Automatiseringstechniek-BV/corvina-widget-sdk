@@ -115,3 +115,22 @@ registerWidget({
   description: "Shows historical string samples with timestamp and configurable delimiter-separated columns",
   help: widgetHelp( require.context( "./widgets/DelimiterDataTable/docs", true, /\.md$/ ) )
 }, manifest); 
+
+
+// BarCard: Vue 2 component (classic SDK widget) (created by corvina-sdk create widget vue)
+import BarCard from "./widgets/BarCard/BarCard";
+import BarCardVue from "./widgets/BarCard/BarCard.vue";
+import { barCardGallery } from "./widgets/BarCard/BarCardGallery";
+import { widgetType as BarCardType } from "./widgets/BarCard/defs";
+registerWidget({
+  type: BarCardType,  // The value is Hiflex.BarCard
+  class: BarCard,
+  component: BarCardVue,
+  gfx: barCardGallery.getDefaultConfiguration,
+  props: barCardGallery.getPropsHandler(),
+  icon: adjustPath( require( "./resources/images/barcard.svg" ) ),
+  category: "Cards",
+  displayName: "Bar Card",
+  description: "A Card widget with a horizontal progressbar, a label for description and a numeric value with units",
+  help: widgetHelp( require.context( "./widgets/BarCard/docs", true, /\.md$/ ) )
+}, manifest);
