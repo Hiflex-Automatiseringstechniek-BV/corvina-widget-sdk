@@ -130,10 +130,10 @@ export default {
       };
     },
     fillStyle() {
+      // No radius of its own: the bar clips the fill to its round ends, the leading edge stays straight
       return {
         width: this.percent + "%",
         background: this.barFillColor,
-        borderRadius: this.barEndType === "round" ? (this.barHeight / 2) + "px" : "0",
         transition: this.barTransitionStyle
       };
     },
