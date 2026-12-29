@@ -9,7 +9,8 @@
                 "Hiflex.StateImage",
                 "Hiflex.GaugeCard",
                 "Hiflex.DelimiterDataTable",
-                "Hiflex.BarCard"],
+                "Hiflex.BarCard",
+                "Hiflex.HistogramChart"],
     "resources": {
         "images": [
             "numericlabel.svg",
@@ -20,7 +21,8 @@
             "stateimage.svg",
             "gaugecard.svg",
             "delimiterdatatable.svg",
-            "barcard.svg"
+            "barcard.svg",
+            "histogramchart.svg"
         ],
         "icon": [
             "numericlabel.svg",
@@ -29,7 +31,8 @@
             "stateimage.svg",
             "gaugecard.svg",
             "delimiterdatatable.svg",
-            "barcard.svg"
+            "barcard.svg",
+            "histogramchart.svg"
         ]
     }
 }

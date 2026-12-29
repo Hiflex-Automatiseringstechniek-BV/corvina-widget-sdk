@@ -134,3 +134,22 @@ registerWidget({
   description: "A Card widget with a horizontal progressbar, a label for description and a numeric value with units",
   help: widgetHelp( require.context( "./widgets/BarCard/docs", true, /\.md$/ ) )
 }, manifest);
+
+// HistogramChart: Vue 2 component (classic SDK widget) (created by corvina-sdk create widget vue)
+import HistogramChart from "./widgets/HistogramChart/HistogramChart";
+import HistogramChartVue from "./widgets/HistogramChart/HistogramChart.vue";
+import { histogramChartGallery } from "./widgets/HistogramChart/HistogramChartGallery";
+import { widgetType as HistogramChartType } from "./widgets/HistogramChart/defs";
+registerWidget({
+  type: HistogramChartType,  // The value is Hiflex.HistogramChart
+  class: HistogramChart,
+  component: HistogramChartVue,
+  gfx: histogramChartGallery.getDefaultConfiguration,
+  props: histogramChartGallery.getPropsHandler(),
+  icon: adjustPath( require( "./resources/images/histogramchart.svg" ) ),
+  category: "Charts",
+  displayName: "Histogram Chart",
+  // What the widget shows and what its properties are for: the Corvina AI assistant reads it
+  description: "Plots the distribution of numeric historical samples from a linked tag as a histogram. The time window can follow the dashboard DataWindow; configure the number of bins, sample limit, and bar color.",
+  help: widgetHelp( require.context( "./widgets/HistogramChart/docs", true, /\.md$/ ) )
+}, manifest);   

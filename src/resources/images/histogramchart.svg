@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Livello_2"
+   data-name="Livello 2"
+   viewBox="0 0 42 42"
+   width="42"
+   height="42"
+   version="1.1"
+   sodipodi:docname="histogramchart.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="20.357143"
+     inkscape:cx="21"
+     inkscape:cy="21"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="3832"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="Livello_2" />
+  <defs
+     id="defs1">
+    <style
+       id="style1">.cls-1{fill:#c8c8c8;}</style>
+  </defs>
+  <path
+     class="cls-1"
+     d="M 1,34.67 H 1.33 V 29 h 7.34 v 5.67 H 9.335 V 21 h 7.33 V 34.67 H 25.37 V 21 h 7.33 v 13.67 h 0.63 v -5.675 h 7.34 V 34.67 H 41 c 1.333333,0 1.333333,2 0,2 H 1 c -1.33333275,0 -1.33333275,-2 0,-2 z M 6.67,31 H 3.33 v 3.67 h 3.34 z m 7.995,-8 h -3.33 v 11.67 h 3.33 z M 30.7,23 h -3.33 v 11.67 h 3.33 z m 7.97,8.005 h -3.34 v 3.675 h 3.34 z M 17.37,34.67 V 15 H 24.7 V 34.67 M 22.7,17 h -3.33 v 17.67 h 3.33 z"
+     id="path1"
+     sodipodi:nodetypes="sccccccccccccccccssssccccccccccccccccccccccccccccc" />
+</svg>
