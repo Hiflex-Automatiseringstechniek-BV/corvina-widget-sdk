@@ -152,4 +152,25 @@ registerWidget({
   // What the widget shows and what its properties are for: the Corvina AI assistant reads it
   description: "Plots the distribution of numeric historical samples from a linked tag as a histogram. The time window can follow the dashboard DataWindow; configure the number of bins, sample limit, and bar color.",
   help: widgetHelp( require.context( "./widgets/HistogramChart/docs", true, /\.md$/ ) )
-}, manifest);   
+}, manifest);
+
+// AlarmCountTable: Vue 2 component (classic SDK widget) (created by corvina-sdk create widget vue)
+import AlarmCountTable from "./widgets/AlarmCountTable/AlarmCountTable";
+import AlarmCountTableVue from "./widgets/AlarmCountTable/AlarmCountTable.vue";
+import { alarmCountTableGallery } from "./widgets/AlarmCountTable/AlarmCountTableGallery";
+import { widgetType as AlarmCountTableType } from "./widgets/AlarmCountTable/defs";
+import AlarmCountTableColumnsPropControl from "./widgets/AlarmCountTable/AlarmCountTableColumnsPropControl.vue";
+registerPropControl( AlarmCountTableColumnsPropControl );
+registerWidget({
+  type: AlarmCountTableType,  // The value is Hiflex.AlarmCountTable
+  class: AlarmCountTable,
+  component: AlarmCountTableVue,
+  gfx: alarmCountTableGallery.getDefaultConfiguration,
+  props: alarmCountTableGallery.getPropsHandler(),
+  icon: adjustPath( require( "./resources/images/alarmcounttable.svg" ) ),
+  category: "Tables",
+  displayName: "Alarm Count Table",
+  // What the widget shows and what its properties are for: the Corvina AI assistant reads it
+  description: "Table that counts how often each alarm of each device occurred in a period, the most frequent first, with the date and time of its first and last occurrence, the severity, the device name, the alarm name and the alarm text. It loads the alarm history of the organization by itself: no tag is needed for the alarms. Connect Start Date and End Date to a Data Window to choose the period; filter on alarm name, device name, description and severity.",
+  help: widgetHelp( require.context( "./widgets/AlarmCountTable/docs", true, /\.md$/ ) )
+}, manifest);

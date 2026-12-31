@@ -10,7 +10,8 @@
                 "Hiflex.GaugeCard",
                 "Hiflex.DelimiterDataTable",
                 "Hiflex.BarCard",
-                "Hiflex.HistogramChart"],
+                "Hiflex.HistogramChart",
+                "Hiflex.AlarmCountTable"],
     "resources": {
         "images": [
             "numericlabel.svg",
@@ -22,7 +23,8 @@
             "gaugecard.svg",
             "delimiterdatatable.svg",
             "barcard.svg",
-            "histogramchart.svg"
+            "histogramchart.svg",
+            "alarmcounttable.svg"
         ],
         "icon": [
             "numericlabel.svg",
@@ -32,7 +34,8 @@
             "gaugecard.svg",
             "delimiterdatatable.svg",
             "barcard.svg",
-            "histogramchart.svg"
+            "histogramchart.svg",
+            "alarmcounttable.svg"
         ]
     }
 }
